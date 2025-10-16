@@ -1,0 +1,192 @@
+\documentclass[a4paper, 12pt]{article}
+
+% Package digunakan dalam dokumen laporan dan constraint
+\usepackage[a4paper, margin=1in]{geometry}
+\usepackage{tabularx}
+\usepackage[utf8]{inputenc}
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage{array}
+\usepackage[bahasa]{babel}
+\usepackage{setspace}
+\onehalfspacing
+\usepackage{float}
+\usepackage{enumitem}
+
+%awal 
+\begin{document}
+
+%Halman Judul 
+\begin{titlepage}
+    \centering
+    \vspace*{\stretch{1.0}}
+    
+    {\Huge\bfseries Laporan Ujian Tengah Semester\par}
+    \vspace{0.5cm}
+    {\LARGE\bfseries Keamanan, Kesehatan, Keselamatan, dan Lingkungan Kerja Industri (K3L)\par}
+    
+    \vspace{2.5cm}
+    %logo itera 
+    \begin{figure}[htbp] 
+        \centering
+        \includegraphics[width=0.4\linewidth]{Logo_ITERA.png}
+        \label{fig:logo}
+    \end{figure}
+    {\large Disusun oleh:\par}
+    \vspace{0.5cm}
+    {\Large Nama Mahasiswa: Arrauf Setiawan Muhammad Jabar\par}
+    {\Large NIM: 123140032\par}
+    
+    \vspace{\stretch{2.0}}    
+    {\large\bfseries Program Studi Teknik Informatika\par}
+    {\large\bfseries Institut Teknologi Sumatera\par}
+    \vspace{0.5cm}
+    {\large Dosen Penguji:\par}
+    {\large Amrina Mustaqim, S.Si., M.T.\par}
+    {\large Hesti Wahyu Handani, S.Si., M.Si.\par}
+    \vspace{0.5cm}
+    {\large \today\par} 
+    \vspace*{\stretch{1.0}}
+\end{titlepage}
+
+
+
+%Bab 1 
+\section{Konsep dan Peran K3L}
+\noindent\textbf{Judul Kasus:} Analisis Risiko dan Mitigasi Bahaya Fisik \textit{(Slipping Hazard)} di Lingkungan ITERA di Jalan Menuju GSG dan Lapangan Bola dari Arah Asrama ITERA
+
+\subsection{Deskripsi Situasi}
+Daerah yang saya angkat pada tugas ini mempunyai kondisi belum di lakukan pembentonan, berbatu, berpasir dan terdapat lobang lobang yang menjadi tempat air menggenang. hal ini menyebabkan adanya potensi bahaya fisik berupa bahaya terpeleset \textit{(Slipping Hazard)} terhadap pengendara motor/sepeda yang sedang menuju GSG, lapangan bola atau fasilitas lainnya yang ada di sekitar jalan tersebut.
+\subsection{Analisis Konsep K3L}
+Untuk menciptakan lingkungan kampus yang aman, nyaman, dan mencegah terjadinya kecelakaan pada daerah tersebut. 
+Dalam hal ini, konsep K3L di implementasikan adalah sebagai berikut:
+\begin{itemize}
+    \item \textbf{Keselamatan Kerja:}: berfokus pada melindungi seluruh akademika yang melakukan aktifitas dikampus dari potensi kecelakaan terpeleset. kondisi yang terjadi merupakan salah satu kekurangan pada aspek keselamatan yang dapat menyebabkan cedera fisika.
+    \item \textbf{Kesehatan Kerja:} Potensi kecelakaan dapat menimbulkan dampak kesehatan jangka panjang, baik fisik (cedera) maupun psikologis (trauma).
+    \item \textbf{Lingkungan:} Penerapan K3L pada sisi lingkungan adalah dengan melakukan manajemen drainase pada musim hujan agar jalan tidak semakin licin dan juga langkah mengatasi debu pada musim kemarau karna dapat menimbulkna bahaya kesehatan lainnya.
+\end{itemize}
+
+\subsection{Peran K3L di Industri}
+Peran K3L di sini adalah sebagai berikut:
+\begin{enumerate}
+    \item \textbf{Manajemen Risiko Infrastruktur: } K3L berperan dalam mengidentifikasi, menilai, dan mengendalikan bahaya fisik pada lingkungan kampus.
+    \item \textbf{Kepatuhan dan Standarisasi:} Memastikan fasilitas kampus memenuhi standar keselamatan ditetapkan oleh lembaga terkait.
+    \item \textbf{Menumbuhkan Budaya Keslamatan:}  Menumbuhkan kesadaran akademika kampus untuk melaporkan daerah yang memiliki potensi bahaya kepada pihak terkait.
+\end{enumerate}
+
+\subsection{Strategi Komunikasi}
+Strategi komunikasi yang efektif harus di lakukan dengan cara memberikan rambu peringatan bahwa jalan rusak agar akademika yang beraktifitas bisa lebih hati hati. kemudian untuk melakukan perbaikan diperlukan komunikasi dalam bentuk laporan agar potensi bahaya tersebut bisa teratasi.
+%Bab 2 
+\section{Regulasi dan Standar K3L}
+\noindent\textbf{Judul Kasus:}  Analisis Risiko dan Mitigasi Bahaya Fisik \textit{(Slipping Hazard)} di Lingkungan ITERA di Jalan Menuju GSG dan Lapangan Bola dari Arah Asrama ITERA.
+
+\subsection{Analisis Keterkaitan Regulasi}
+Kondisi bahaya pada kasus ini relevan dengan beberapa regulasi dan standar K3L, antara lain:
+\begin{itemize}
+    \item \textbf{Undang-Undang No. 22 Tahun 2009 tentang Lalu Lintas dan Angkutan Jalan (LLAJ):}  aturan ini mengatur penyelenggara jalan (dalam hal ini ITERA) wajib memperbaiki kerusakan jalan yang dapat membahayakan keselamatan pengguna jalan terlebih pada lingkungan akademik.
+    \item \textbf{ISO 45001:2018 (Sistem Manajemen K3):} Sesuai Klausul 6.1.2, organisasi wajib mengidentifikasi bahaya, menilai, dan mengendalikan risiko K3L secara proaktif(dalam hal ini dilingkungan ITERA).
+\end{itemize}
+
+\subsection{Langkah Perbaikan Sistem}
+Perbaikan secara sistematis dapat dilakukan menggunakan \textit{Plan-Do-Check-Act} (PDCA):
+\begin{description}
+    \item[Plan] Merancang solusi yang terbaik lengkap dengan perencanaan anggaran dan jadwal pelaksanaannya
+    \item[Do] Melakukan eksekusi dari solusi yang sudah dirancang pada tahap plan.
+    \item[Check] Melakukan pemantauan dan evaluasi dari solusi tersebut. apakah masih ada yang menimbulkan potensi bahaya lainnya?
+    \item[Act] Melakukan tindakan berupa solusi tambahan jika terdapat potensi bahaya lainnya(agar ini tidak dilakukan, lakukan analisis mendalam saat melakukan perencanaan.
+\end{description}
+
+\subsection{Peran Komunikasi \& Pelatihan}
+Komunikasi penting agar potensi ini dapat diatasi dan tidak menimbulkan bahaya lagi kedepannya. sehingga civitas akademika ITERA dapat melaksanakan aktivitasnya dengan selamat, aman, nyaman, dan sehat.
+
+%Bab 3 
+\section{Identifikasi Bahaya dan Analisis Risiko}
+
+\subsection{Identifikasi Jenis Bahaya}
+Jenis bahaya dari daerah ini adalah adalah \textbf{Bahaya Fisik}. Bahaya 
+ini disebabkan oleh jalan yang berbatu sehingga menimbulkan potensi bahaya terpeleset terhadap civitas akademika yang menggunakan jalan tersebut. 
+\subsection{Analisis Risiko}
+
+\begin{table}[H]
+    \centering
+    \caption{Tabel Analisis Risiko pad Jalan Menuju GSG dan Lapangan Bola dari Arah Asrama ITERA}
+    \label{tab:risiko}
+    \fontsize{8pt}{10pt}\selectfont
+    \begin{tabularx}{\textwidth}{>{\centering\arraybackslash}p{0.7cm} 
+                                   >{\centering\arraybackslash}p{1.3cm} 
+                                   >{\raggedright\arraybackslash}p{2.5cm} 
+                                   >{\raggedright\arraybackslash}p{2.2cm} 
+                                   >{\centering\arraybackslash}p{1.1cm} 
+                                   >{\centering\arraybackslash}p{1.1cm} 
+                                   >{\centering\arraybackslash}p{1.2cm} 
+                                   >{\raggedright\arraybackslash}X}
+        \toprule
+        \textbf{No} & \textbf{Jenis Bahaya} & \textbf{Sumber Bahaya} & \textbf{Potensi Akibat} & \textbf{Nilai\ Kemung\-kinan} & \textbf{Nilai\ Kepa\-rahan} & \textbf{Tingkat Risiko} & \textbf{Rekomendasi Pengendalian} \\
+        \midrule
+        1 & Fisik\textit{(Slipping Hazard)} & batu batu dan pasir yang menyebabkan jalan licin di sepanjang jalan & cedera ringan(terpeleset sampe lecet lecet) , cedera berat (terpeleset sampe jauh dalam kondisi yang fatal sehinga menyebabkan patah kaki).
+        & 4 & 4 & 16 (Tinggi) & 
+        \textbf{1.} Rekayasa Teknik: pembetonan jalan sepanjang jalan hingga menuju GSG
+        \newline
+        \textbf{2.} PPE: Menggunakan pakaian yang menutupi semua bagian tubuh dan menggunakan helm agar mengurangi cedera. \\
+        \bottomrule
+    \end{tabularx}
+\end{table}
+
+\subsection{Alat Bantu Identifikasi Bahaya}
+Metode atau alat bantu yang digunakan untuk mengidentifikasi bahaya ini adalah :
+\begin{enumerate}
+    \item \textbf{Inspeksi Keselamatan (\textit{Safety Inspection}):} Melakukan pengamatan langsung ke lokasi yang berpotensi bahaya.
+\end{enumerate}
+
+
+%Bab 4 
+\section{Penerapan SOP \& Sikap Akademik}
+
+\subsection{Rancangan Singkat SOP untuk kasus yang telah anda pilih}
+
+\begin{table}[H]
+    \centering
+    \caption{SOP: Prosedur Aman Melintasi Jalan Akses GSG Berbatu (kendaraan roda 2)}
+    \label{tab:sop}
+    \begin{tabularx}{\textwidth}{>{\centering\arraybackslash}p{1.5cm} 
+                                  >{\raggedright\arraybackslash}X 
+                                  >{\centering\arraybackslash}p{3cm} 
+                                  >{\centering\arraybackslash}p{3cm}}
+        \toprule
+        \textbf{Langkah} & \textbf{Deskripsi Tindakan} & \textbf{Penanggung Jawab} & \textbf{Alat yang Digunakan} \\
+        \midrule
+        1 & Pastikan ban dalam kondisi baik(tekanan dan tidak botak). & pengendara & Ban \\
+        \addlinespace
+        2 & Turunkan kecepatan mengendarqa. & Pengendara & spidometer\\
+        \addlinespace
+        3 & Gunakan Helm & Pengendara & Helm \\
+        \addlinespace
+        4 & Pilih jalur yang lebih bagusan(lebih rata/lebih dikit batu) & pengendara & - \\
+        \bottomrule
+    \end{tabularx}
+\end{table}
+
+\subsection{Sikap Akademik dan Komunikatif}
+untuk membuat lingkungan ITERA aman dan nyaman, penerapan sikap akademik dan komunikatif sangat penting. Sikap ini diwujudkan melalui:
+\begin{itemize}
+    \item \textbf{Sikap Analitis:} Mengidentifikasi masalah secara sistematis dan detail (identifikasi bahaya, analisis risiko) dan tidak hanya menyampaikan keluhan umum(ngedumel, ngegosip).
+    \item \textbf{Sikap Bertanggung Jawab:} Melakukan pelaporan temuan untuk keselamatan dan keamanan civitas akademika di lingkungan ITERA.
+    \item \textbf{Sikap Komunikatif:} membuat data dan analisis dalam format yang formal, jelas, dan persuasif kepada pihak berwenang(laporan tersturktur).
+\end{itemize}
+
+\newpage
+\section{Lampiran}
+\begin{enumerate}
+  \item Gambar Kondisi 
+
+  \begin{figure}[H]
+    \centering
+    \includegraphics[width = .5\linewidth]{K3LUTSINI.jpg}
+    \caption{Kondisi Lapangan}
+  \end{figure}  
+\item Link repository GitHub : \url{https://github.com/arrauf02/UTS-K3L-123140032}
+
+\end{enumerate}
+
+% %-- AKHIR DOKUMEN --% %
+\end{document}
